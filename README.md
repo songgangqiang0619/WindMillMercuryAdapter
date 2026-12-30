@@ -1,4 +1,4 @@
-# WindMillMercuryAdapter-spm
+# WindMillMercuryAdapter
 
 Production tag `5.12.1` · Product `MercuryAdapter`.
 
